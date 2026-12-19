@@ -50,4 +50,4 @@ Flutter (Dart) · BLoC · SQLite con FTS5 · Python (PyMuPDF, OCR) para la extra
 
 Proyecto académico, gratuito e independiente. **No es oficial** y no tiene afiliación con INGEOMIN, el Ministerio de Energía y Minas ni PDVSA. Los textos citados son de sus autores y editores.
 
-App © 2026 Adelfo™ (Josué Assivadam Infante). Todos los derechos reservados sobre la app y su código.
+App © 2026 Adelfo™ (Josué Infante). Todos los derechos reservados sobre la app y su código.
