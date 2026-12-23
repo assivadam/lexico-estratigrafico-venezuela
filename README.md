@@ -19,7 +19,8 @@ App Android, sin conexión, para consultar las **1.429 unidades estratigráficas
 - **Búsqueda** por nombre, sinónimos, rocas o fósiles, sin importar acentos.
 - **135 paleomapas** de 0 a 1.800 Ma, con la silueta de Venezuela en su posición de cada edad y las unidades presentes en ese momento.
 - **Escala geocronológica ICS v2026/06** completa, en lista y en lámina, con las unidades que nombran cada intervalo.
-- **Tablas de correlación** de las cuencas venezolanas, redibujadas a partir de las figuras originales.
+- **Tablas de correlación** de las cuencas venezolanas, con la figura original del *Código Estratigráfico de Venezuela* (© PDVSA-Intevep) y una versión redibujada para leerla en el teléfono.
+- **Mapa geológico** del USGS (1:750.000), enlazado con las fichas.
 - **Mapa de cuencas** sobre relieve real.
 - Funciona **sin conexión**, con modo claro y oscuro.
 
@@ -40,6 +41,9 @@ Flutter (Dart) · BLoC · SQLite con FTS5 · Python (PyMuPDF, OCR) para la extra
 
 - *Léxico Estratigráfico de Venezuela* (1997). Ministerio de Energía y Minas, Comisión Venezolana de Estratigrafía y Terminología. Bol. Geol., Publ. Esp. 12. Versión digital: INGEOMIN (2021).
 - González de Juana, C., Iturralde de Arozena, J. M. y Picard Cadillat, X. (1980). *Geología de Venezuela y de sus cuencas petrolíferas*.
+- Tablas de correlación por cuenca: *Código Estratigráfico de Venezuela*, figuras © PDVSA-Intevep, de L.E.V. (1970), M. Castro y A. Mederos (1984), G. D. Kiser (1989), F. Urbani (1997) y M. L. Gamero (1997). Redibujadas para la app; la de Maracaibo, además, traducida del inglés.
+- Díaz de Gamero, M. L. (1977). *GEOS* (UCV) 22, figs. 2, 4, 11 y 12, en la versión en color del *Código Estratigráfico de Venezuela*. Redibujadas.
+- Garrity, C. P., Hackley, P. C. y Urbani, F. (2006). *Digital Geologic Map and GIS Database of Venezuela*. USGS Data Series 199. doi:10.3133/ds199 (dominio público). Modificado.
 - Scotese, C. R. y Wright, N. (2018). PaleoDEMs. doi:10.5281/zenodo.5460860 (CC BY 4.0). Modificado.
 - Cao, X. et al. (2024). Modelo de placas, *Geoscience Frontiers* 15, 101922. doi:10.5281/zenodo.13628813 (CC BY 4.0). Modificado.
 - International Commission on Stratigraphy. Tabla Cronoestratigráfica Internacional v2026/06 (CC BY 4.0).
@@ -48,6 +52,8 @@ Flutter (Dart) · BLoC · SQLite con FTS5 · Python (PyMuPDF, OCR) para la extra
 
 ## Aviso
 
-Proyecto académico, gratuito e independiente. **No es oficial** y no tiene afiliación con INGEOMIN, el Ministerio de Energía y Minas ni PDVSA. Los textos citados son de sus autores y editores.
+Proyecto académico, gratuito e independiente. **No es oficial** y no tiene afiliación con INGEOMIN, el Ministerio de Energía y Minas, PDVSA ni Intevep. Los textos y las figuras, también en su versión redibujada, son de sus autores y editores.
+
+La app no recoge datos personales: [política de privacidad](PRIVACIDAD.md).
 
 App © 2026 Adelfo™ (Josué Infante). Todos los derechos reservados sobre la app y su código.
