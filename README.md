@@ -1,6 +1,6 @@
 # Léxico Estratigráfico Interactivo de Venezuela
 
-App Android, sin conexión, para consultar las **1.429 unidades estratigráficas** del *Léxico Estratigráfico de Venezuela* (MEM, 1997), con cada dato citado con su página del libro.
+App Android, sin conexión, para consultar las **1.429 unidades estratigráficas** del *Léxico Estratigráfico de Venezuela* (MEM, 1997), citadas con su página del libro.
 
 > **Estado:** en etapa final, antes de publicarse en Google Play.
 > Este repositorio es una vitrina del proyecto: el código no está publicado.
